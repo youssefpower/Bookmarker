@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font awesome -->
+     <link rel="stylesheet" href="all files/css/all.min.css">
+     <!-- BOOTSTRAP -->
+      <link rel="stylesheet" href="all files/css/bootstrap.min.css">
+      <!-- main css -->
+       <link rel="stylesheet" href="all files/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+   <div class=" all py-2 container d-flex flex-column justify-content-center align-items-center ">
+    <h1 class=" py-5 position-relative">Bookmarker</h1>
+    <div class=" book py-2  d-flex flex-column justify-content-center align-items-center">
+        <h2 class="gradient-text">
+  <i class="fa-solid fa-bookmark gradient-icon1"></i>
+  Bookmark your favorite sites
+  <i class="fa-solid fa-bookmark gradient-icon2"></i>
+</h2>
+
+    </div>
+<!-- /////////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+
+<div class="site-name py-5 d-flex flex-column justify-content-center w-100">
+            <label for="bookmarkName"  class="pb-2 fw-semibold">
+                <i class="fa-solid fa-book-bookmark pe-2"></i>
+                
+              Site Name
+            </label>
+            <input class="form-control " type="text" id="bookmarkName" placeholder="bookmarkName " >
+         </div>
+         <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+          <div class="site-name py-1 d-flex flex-column justify-content-center w-100">
+            <label for="bookmarkURL" class="pb-2 fw-semibold">
+                <i class="fa-solid fa-link  pe-2"></i>
+                
+              Website URL
+            </label>
+            <input class="form-control " type="url" id="bookmarkURL" placeholder="bookmarkURL " >
+         </div>
+         <!-- ////////////////////////////////////////////////////////////////////////////////////// -->
+          <button type="button" onclick="submit();" class="btn btn-danger px-5 mt-3">Submit</button>
+          <!-- ////////////////////////////////////////////////////////////////////////////////////// -->
+        <table class="table mt-4 text-center bg-light">
+            <thead>
+                <tr>
+                 <th class="text-capitalize">index</th>
+                 <th class="text-capitalize">Website Name</th>
+                 <th class="text-capitalize">Visit</th> 
+                 <th class="text-capitalize">Delete</th>
+
+                </tr>
+            </thead>
+            <tbody id="tablecaption">
+            
+            </tbody>
+        </table>
+        </div>
+
+    <script src="all files/js/bootstrap.bundle.min.js"></script>
+   <script src="all files/js/index.js"></script>
+</body>
+</html>
